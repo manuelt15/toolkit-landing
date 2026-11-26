@@ -56,14 +56,6 @@
       "estado": "global"
     },
     {
-      "id": "shadcn",
-      "scope": "proyecto",
-      "origen": "externa",
-      "nivel": "recomendada",
-      "repo": "shadcn-ui/ui",
-      "estado": "instalada"
-    },
-    {
       "id": "emil-design-eng",
       "scope": "global",
       "origen": "externa",
@@ -126,6 +118,16 @@
       "nivel": "obligatoria",
       "version": "0.0.0",
       "hash": "sha256-4b7a0d6e02eacc18"
+    },
+    {
+      "id": "shadcn",
+      "scope": "proyecto",
+      "origen": "externa",
+      "nivel": "recomendada",
+      "repo": "shadcn-ui/ui",
+      "estado": "instalada",
+      "revision": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+      "instalado": "2026-11-26T00:48:04.770Z"
     }
   ]
 }

@@ -1,4 +1,4 @@
-<!-- toolkit:public v0.0.0 -->
+<!-- toolkit:public v0.1.1 -->
 ## Flujo de sesión (obligatorio)
 - Al empezar: ejecuta `tk start` y lee lo que imprime (si no tienes `tk`, lee
   `memory/MEMORY.md`). Lee `memory/pending.md` antes de proponer trabajo.
@@ -10,8 +10,8 @@
 ## Skills de este proyecto
 - `cierre`: Deja handover, pendientes y lecciones para que la siguiente sesión sepa qué seguir
 - `seguridad-rgpd`: RGPD, LOPDGDD, LSSI-CE, AI Act y seguridad mínima, con lo que bloquea un lanzamiento
-- `shadcn`: Añadir, componer y arreglar componentes shadcn (sobre Radix y tu DESIGN.md)
 - `diseno-propio`: Toda la UI sale de DESIGN.md; si falta un token se pregunta; checklist anti-genérico
+- `shadcn`: Añadir, componer y arreglar componentes shadcn (sobre Radix y tu DESIGN.md)
 
 Además, desde la instalación global de cada máquina: `systematic-debugging`, `verification-before-completion`, `emil-design-eng`, `next-best-practices`, `vercel-react-best-practices`, `nuevo-proyecto`, `grill-me`, `find-skills`, `humanizer`.
 
