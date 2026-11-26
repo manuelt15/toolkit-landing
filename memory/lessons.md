@@ -17,3 +17,13 @@ Solo correcciones reales. Formato: corrección, causa, fix, regla.
   `checklist()` de `src/session.mjs`; autores sacados del campo `repo` del catálogo.
 - **Regla:** cualquier texto de la web sobre lo que hace una skill o un comando se verifica antes
   contra su `SKILL.md` o su código, y nombra la skill que lo hace.
+
+## Un aviso de dependencia se cierra con `overrides`, no bajando la herramienta
+
+- El aviso de `minimatch` (GHSA-g3hv-75wg-m249, corregido en 11.0.1) llegaba por dos rutas de
+  desarrollo: la CLI de shadcn (`@ts-morph/common`) y el parser de typescript-eslint. Bajar shadcn
+  habría roto el flujo y no hacía falta.
+- Lo correcto es un `overrides` **acotado al padre**, no global: forzar la versión en todo el árbol
+  puede romper los plugins de eslint, que van con minimatch 3.
+- Se demuestra con la API batch de OSV sobre el lockfile, que es el mismo paso que hace
+  osv-scanner: nombre y versión de cada paquete, y cero avisos. `npm audit` no basta como prueba.

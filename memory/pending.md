@@ -12,5 +12,6 @@
 
 - 2026-11-07: sin aviso legal completo ni páginas legales: proyecto gratuito sin actividad
   económica, sin cookies, analítica ni formularios. Contacto por issues de GitHub.
-- 2026-11-07: los 6 avisos de `npm audit` vienen de la CLI `shadcn`, que no entra en la web
-  compilada. No se tocan (el "arreglo" sería bajar shadcn a 1.0.0).
+- 2026-11-26: cerrados los avisos de dependencias con `overrides` acotados al padre
+  (`@ts-morph/common` y `@typescript-eslint/typescript-estree` a minimatch ^11.0.1), sin bajar
+  shadcn. El lock queda con 0 avisos en OSV sobre 680 paquetes. Ver `memory/lessons.md`.
