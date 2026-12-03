@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "command -v tk >/dev/null 2>&1 && tk start || true"
+            "command": "[ -x /opt/homebrew/bin/tk ] && /opt/homebrew/bin/tk start || true"
           }
         ]
       }

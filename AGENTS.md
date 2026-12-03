@@ -18,7 +18,8 @@ Además, desde la instalación global de cada máquina: `systematic-debugging`, 
 ## Diseño
 - No generes diseños genéricos de shadcn. Toda UI sale de `DESIGN.md`; si falta un token,
   pregunta en vez de inventarlo.
-- shadcn sobre Radix: `npx shadcn@latest init --base radix`.
+- shadcn sobre Radix: instala `shadcn@^4.23.0` como devDependency y ejecuta
+  `npx shadcn init --base radix`. Nada de `@latest`: npx resolvería otra versión.
 - Antes de la primera pantalla y al revisar UI: skill `diseno-propio` (y su checklist).
 
 ## Módulos
