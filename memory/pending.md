@@ -15,6 +15,13 @@
 - 2026-11-26: cerrados los avisos de dependencias con `overrides` acotados al padre
   (`@ts-morph/common` y `@typescript-eslint/typescript-estree` a minimatch ^11.0.1), sin bajar
   shadcn. El lock queda con 0 avisos en OSV sobre 680 paquetes. Ver `memory/lessons.md`.
+- 2026-12-03, auditoría del día: **la CSP se queda con `script-src 'self' 'unsafe-inline'`**, riesgo
+  aceptado por Manuel. Quitar el inline obliga a nonce por petición (middleware) o a hashes de los
+  scripts que inyecta Next, y hoy no hay ningún sitio donde se pinte HTML de terceros: el único
+  `dangerouslySetInnerHTML` es el script de tema, que es una constante sin datos de petición. Se
+  revisa si algún día entra contenido de usuario. Los otros cuatro hallazgos del 03/12 sí se
+  cerraron: cross-spawn a 7.1.2, shadcn a devDependencies, `actions/checkout` fijado por SHA y un
+  job de CI que compila, comprueba tipos, pasa lint y audita dependencias.
 
 - Dos hallazgos de la auditoría del 26/11 **no se pueden cerrar desde este repo** porque el
   fichero lo escribe el toolkit, no el proyecto. Van a `toolkit-public` y piden versión nueva:
