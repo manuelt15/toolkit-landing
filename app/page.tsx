@@ -21,6 +21,7 @@ const skills = Object.values(catalog.skills) as Skill[];
 const NPM_LIVE = true;
 const REPO_URL ="https://github.com/manuelt15/toolkit-public";
 const NPM_URL = "https://www.npmjs.com/package/@manuelt15/toolkit";
+const INSTALL_CMD = "npm install -g @manuelt15/toolkit";
 // Un icono por módulo, del mismo set que el resto de la página. Si el catálogo trae un módulo
 // nuevo sin icono aquí, sale el genérico.
 const MODULE_ICONS: Record<string, LucideIcon> = {
@@ -393,8 +394,9 @@ export default function Home() {
             </div>
             <Terminal
               title="instalar"
+              copy={{ text: INSTALL_CMD, label: "Copiar el comando de instalación" }}
               lines={[
-                { text: "npm install -g @manuelt15/toolkit", tone: "prompt" },
+                { text: INSTALL_CMD, tone: "prompt" },
                 { text: "mkdir mi-proyecto && cd mi-proyecto", tone: "prompt" },
                 { text: "tk", tone: "prompt" },
               ]}

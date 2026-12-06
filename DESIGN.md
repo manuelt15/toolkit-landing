@@ -6,7 +6,7 @@
 > - Tipografía: Inter variable (Saans es comercial), pesos 650 / 450 / 300, sin tracking.
 >   Mono para comandos: la mono del sistema (`ui-monospace`).
 > - El contenido que aporta el "color" son bloques de terminal y código, no capturas de apps.
-> - `{colors.accent}` (#0066ff) solo para una señal: el aviso "Próximamente en npm". Nunca en CTAs.
+> - `{colors.accent}` (#0066ff) solo para una señal: el aviso de npm de la sección de instalar. Nunca en CTAs.
 > - Sin raya larga en ningún texto (se han cambiado por dos puntos en este documento).
 > - Logos de agentes ("Funciona con"): solo el símbolo oficial de cada marca, sin caja ni
 >   fondo, a 24px junto al nombre. Claude en su naranja; Codex y Hermes en negro (blanco en

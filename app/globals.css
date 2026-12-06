@@ -3,7 +3,7 @@
 @import "shadcn/tailwind.css";
 
 /* Tokens de DESIGN.md. Monocromo: tinta sobre blanco, una escalera de grises en lugar de
-   sombras, un solo acento (azul) reservado para el aviso "Próximamente en npm". */
+   sombras, un solo acento (azul) reservado para el aviso de npm de la sección de instalar. */
 
 @custom-variant dark (&:where(.dark, .dark *));
 
