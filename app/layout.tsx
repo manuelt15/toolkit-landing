@@ -11,10 +11,34 @@ const inter = Inter({
   display: "swap",
 });
 
+const DESCRIPTION =
+  "Un comando que monta tu proyecto para Claude Code, Codex o Hermes: módulos, skills explicadas y un cierre de sesión que deja dicho qué sigue.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://toolkit-landing-delta.vercel.app"),
   title: "tk: proyectos con agentes",
-  description:
-    "Un comando que monta tu proyecto para Claude Code, Codex o Hermes: módulos, skills explicadas y un cierre de sesión que deja dicho qué sigue.",
+  description: DESCRIPTION,
+  openGraph: {
+    title: "tk: proyectos con agentes",
+    description: DESCRIPTION,
+    siteName: "tk",
+    locale: "es_ES",
+    type: "website",
+    images: [
+      {
+        url: "/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Portada de tk: Empieza proyectos con agentes. Sin partir de cero. Junto a un terminal con el asistente.",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "tk: proyectos con agentes",
+    description: DESCRIPTION,
+    images: ["/og.png"],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
