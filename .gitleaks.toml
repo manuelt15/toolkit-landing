@@ -10,14 +10,14 @@ description = "Dependencias, artefactos generados y lockfiles"
 paths = [
   # dependencias y entornos virtuales
   '''(^|/)node_modules/''',
-  '''(^|/)\.venv/''',
-  '''(^|/)vendor/''',
+  '''^\.venv/''',
+  '''^vendor/''',
   # artefactos de build
-  '''(^|/)\.next/''',
-  '''(^|/)dist/''',
-  '''(^|/)build/''',
-  '''(^|/)out/''',
-  '''(^|/)coverage/''',
+  '''^\.next/''',
+  '''^dist/''',
+  '''^build/''',
+  '''^out/''',
+  '''^coverage/''',
   # lockfiles
   '''(^|/)package-lock\.json$''',
   '''(^|/)pnpm-lock\.yaml$''',
