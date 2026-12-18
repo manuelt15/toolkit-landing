@@ -16,8 +16,8 @@ con agentes de IA (Claude Code, Codex y Hermes).
 - **Sesiones:** `tk start` al empezar y `tk close` al terminar, con un handover para la
   siguiente sesión.
 - **Módulos y tipos de proyecto:** qué da y qué cuesta cada módulo.
-- **Seguridad:** sin telemetría, comandos de terceros siempre a la vista y emails fuera
-  del proyecto.
+- **Seguridad:** sin telemetría, instalación de terceros a la vista y verificada, y emails
+  fuera del proyecto.
 - **Instalar** y preguntas frecuentes.
 
 Todo lo que dice de módulos, tipos de proyecto y skills sale de `content/catalog.json`, una
@@ -30,7 +30,7 @@ de lucide. Fuente Inter servida desde el propio sitio con `next/font`.
 
 ## Desarrollo
 
-Requisitos: Node 22 o superior.
+Requisitos: Node 22.20.0 o superior.
 
 ```bash
 npm install

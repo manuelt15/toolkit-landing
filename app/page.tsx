@@ -72,7 +72,7 @@ const WHY = [
   {
     icon: Blocks,
     title: "Las skills que más uso, en su origen.",
-    text: `Las de otras personas que me sirven al empezar un proyecto, junto a ${ownSkills} propias. tk no las copia: enseña el comando y las instala desde su origen, con su licencia.`,
+    text: `Las de otras personas que me sirven al empezar un proyecto, junto a ${ownSkills} propias. tk no las incluye en el paquete: las descarga desde su origen, con su licencia, y solo las activa si el contenido coincide con una revisión aprobada.`,
   },
   {
     icon: ShieldCheck,
@@ -121,7 +121,7 @@ const STEPS = [
     n: "2",
     icon: BookOpenText,
     title: "Te explica cada skill.",
-    text: "Para qué sirve cada una, cuáles son obligatorias por tus módulos y cuáles ya tienes en global, con la opción de llevarlas también al proyecto.",
+    text: "Para qué sirve cada una, cuáles son obligatorias por tus módulos y cuáles ya tienes en global. Antes de instalar te enseña origen, commit, huella y comando, y solo instala lo que autorices.",
   },
   {
     n: "3",
@@ -138,7 +138,7 @@ const FAQ = [
   },
   {
     q: "¿Instala cosas sin preguntar?",
-    a: "No. Las skills de terceros se instalan desde su repositorio con su comando, que siempre ves antes. Eliges ejecutarlos todos, solo los del proyecto, solo los obligatorios o ninguno, y lo que no se instala queda apuntado en los pendientes.",
+    a: "No. Antes de instalar te enseña, por skill, el origen, el commit, la huella y el comando completo, y te pregunta qué autorizas: todos, solo el proyecto, solo los obligatorios o ninguno (ninguno por defecto). Lo autorizado se instala en una carpeta temporal con un instalador fijado dentro de tk y solo se activa si origen, commit y contenido coinciden con la revisión aprobada. Las que no se pueden instalar solas llevan aviso y un paso manual: tk nunca las ejecuta.",
   },
   {
     q: "¿Qué pasa con las skills que ya tengo en global?",
@@ -150,7 +150,7 @@ const FAQ = [
   },
   {
     q: "¿Qué datos guarda de mí?",
-    a: "Nada sale de tu máquina: no hay telemetría ni scripts de instalación. Si usas un perfil con tus identidades de git, los emails nunca se escriben en el proyecto.",
+    a: "Nada sale de tu máquina: no hay telemetría ni postinstall. Solo usa la red cuando autorizas instalar una skill de terceros, que se descarga de su origen. Si usas un perfil con tus identidades de git, los emails nunca se escriben en el proyecto.",
   },
 ];
 
@@ -356,8 +356,8 @@ export default function Home() {
         >
           <ul className="grid gap-4 md:grid-cols-2">
             {[
-              ["Sin telemetría ni postinstall.", "tk no llama a casa. Solo usa la red cuando ejecuta, con tu permiso, el comando de una skill de terceros."],
-              ["Comandos siempre a la vista.", "Antes de ejecutar nada de terceros enseña el comando completo. Las skills de terceros no viajan dentro del paquete: se instalan desde su origen, con su licencia."],
+              ["Sin telemetría ni postinstall.", "tk no llama a casa. Solo usa la red cuando, con tu permiso, instala una skill de terceros desde su origen."],
+              ["Instalación a la vista y verificada.", "Antes de instalar nada de terceros enseña, por skill, origen, commit, huella y comando completo. Las skills no viajan dentro del paquete: se descargan desde su origen, con su licencia, en una carpeta temporal con el instalador skills@1.11.0 que viaja fijado dentro de tk. Solo se activan si origen, commit y contenido coinciden con la revisión aprobada, y las que no se pueden instalar solas llevan aviso y paso manual."],
               ["Tu identidad, fuera del proyecto.", "Detecta tus identidades de git y solo pregunta si hay varias. Los emails nunca se escriben en el proyecto ni en el lock."],
               ["Un doctor que no pisa tus cambios.", "tk doctor comprueba el proyecto contra el lock y con --fix repara lo que falta, pero nunca sobrescribe una skill que hayas editado a mano."],
             ].map(([t, d]) => (
@@ -387,7 +387,7 @@ export default function Home() {
                   : "tk estará disponible en npm en unos días. Entonces se instalará con un comando y se usará con tk en una carpeta vacía."}
               </p>
               <ul className="mt-6 space-y-2 text-[15px] text-text-muted">
-                <li>Node 22 o superior.</li>
+                <li>Node 22.20.0 o superior.</li>
                 <li>macOS o Linux. En Windows, con WSL.</li>
                 <li>Claude Code, Codex o Hermes instalados.</li>
               </ul>
