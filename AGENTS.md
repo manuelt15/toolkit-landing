@@ -50,6 +50,9 @@ Landing de tk: explica qué es el toolkit, cómo se usa y cómo instalarlo
 - Arquitectura: Landing
 - Módulos: repo-seguridad, diseno, next-react, legal
 - Memoria: `memory/`
+- `shadcn` es una guía local (`.agents/skills/shadcn/SKILL.md`), no la skill externa: no la reinstales
+  sobre esa ruta desde el origen externo. La CLI que se usa es la de npm fijada en `package-lock.json`
+  (hoy 4.23.0), con `./node_modules/.bin/shadcn`.
 <!-- /toolkit:project -->
 
 <!-- BEGIN:nextjs-agent-rules -->
