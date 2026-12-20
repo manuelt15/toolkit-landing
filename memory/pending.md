@@ -7,6 +7,12 @@
 - Módulo `repo-seguridad`: Gitleaks en cada commit, .env fuera de git y protecciones de GitHub con gh-secure. Pasos en `docs/toolkit/modulos/repo-seguridad.md`.
 - Módulo `diseno`: falta `@shadcn/lint` (paso del módulo). Pasos en `docs/toolkit/modulos/diseno.md`.
 - Instalar la skill `grill-me`: `npx skills add mattpocock/skills --skill grill-me -g -a claude-code -a codex -a hermes-agent -y`
+- 2026-12-20, auditoría del 19/12 (H4 y H5): la skill local `shadcn` y las guías de módulo
+  (`docs/toolkit/modulos/diseno.md`, `next-react.md`) las instala `tk` desde `toolkit-public`, así
+  que una actualización de `tk` puede devolver `@latest`, `allowed-tools` y los `npx skills add`
+  sin versión fijada. El arreglo de raíz está en `toolkit-public`: `modulos/diseno/MODULO.md:49`,
+  `modulos/ingenieria/MODULO.md:22` y la entrada `shadcn` de `catalogo/catalog.json`. Editarlo
+  aquí no basta.
 
 ## ⛔ Decidido: no volver a proponer
 
