@@ -46,11 +46,9 @@ Cualquier proyecto con interfaz.
 ```bash
 npm install -D shadcn@^4.23.0
 npx shadcn init --base radix
-npx skills add shadcn-ui/ui --skill shadcn -a <agente>
-npx skills add Leonxlnx/taste-skill --skill design-taste-frontend -a <agente>
-npx skills@latest add emilkowalski/skills -a <agente>
 npm install -D @shadcn/lint eslint @typescript-eslint/parser
 ```
+Skills del módulo (referencias, no recetas ejecutables): `shadcn`, `design-taste-frontend` (Taste Skill de Leonxlnx) y las de Emil Kowalski. No instales estas skills desde la rama principal ni con un instalador sin versión fijada; usa solo el mecanismo aprobado de tk si la skill tiene commit e integridad aprobados y comprobados. Si esa referencia no existe, omite esa instalación.
 Después: `plantillas/DESIGN.md` al proyecto y rellenarlo.
 
 ## Notas

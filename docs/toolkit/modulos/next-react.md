@@ -21,11 +21,7 @@ skills: [next-best-practices, vercel-react-best-practices]
 Proyectos con Next.js (tu stack por defecto con TypeScript).
 
 ## Instalación
-```bash
-npx skills add vercel-labs/openreview --skill next-best-practices -a <agente>
-npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices -a <agente>
-```
-(Comandos deducidos de las URLs de skills.sh: comprobar en la página antes de ejecutar.)
+Skills del módulo (referencias, no recetas ejecutables): `next-best-practices` y `vercel-react-best-practices`. No instales estas skills desde la rama principal ni con un instalador sin versión fijada; usa solo el mecanismo aprobado de tk si la skill tiene commit e integridad aprobados y comprobados. Si esa referencia no existe, omite esa instalación.
 
 ## Notas
 - Si ya las tienes en global, el arranque pregunta si las quieres también en el proyecto.
