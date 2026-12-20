@@ -8,6 +8,7 @@ import { Nav } from "@/components/site/nav";
 import { Terminal } from "@/components/site/terminal";
 import { Revela } from "@/components/site/revela";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
+import { authorHref } from "@/lib/author-href.mjs";
 // Todo lo que cuenta la página sale del catálogo real de tk (content/catalog.json),
 // así la web no promete nada que el paquete no tenga.
 type Module = { id: string; title: string; when: string; gives: string; costs: string };
@@ -65,7 +66,7 @@ const AUTHORS = Object.entries(
   }, {}),
 )
   .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
-  .map(([key]) => ({ label: key, href: key.includes(".") ? `https://${key}` : `https://github.com/${key}` }));
+  .map(([key]) => ({ label: key, href: authorHref(key) }));
 
 // Cada frase se apoya en lo que hacen de verdad las skills y tk close; si cambian, cambia esto.
 const WHY = [
@@ -235,12 +236,18 @@ export default function Home() {
           <ul className="mt-4 flex flex-wrap gap-2">
             {AUTHORS.map((a) => (
               <li key={a.label}>
-                <a
-                  href={a.href}
-                  className="inline-flex h-8 items-center rounded-full bg-canvas-soft px-3 font-mono text-[13px] text-ink transition-colors hover:bg-hairline"
-                >
-                  {a.label}
-                </a>
+                {a.href ? (
+                  <a
+                    href={a.href}
+                    className="inline-flex h-8 items-center rounded-full bg-canvas-soft px-3 font-mono text-[13px] text-ink transition-colors hover:bg-hairline"
+                  >
+                    {a.label}
+                  </a>
+                ) : (
+                  <span className="inline-flex h-8 items-center rounded-full bg-canvas-soft px-3 font-mono text-[13px] text-ink">
+                    {a.label}
+                  </span>
+                )}
               </li>
             ))}
           </ul>
