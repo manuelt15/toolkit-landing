@@ -3,7 +3,7 @@
 # dependencias, artefactos de build y lockfiles.
 repos:
   - repo: https://github.com/gitleaks/gitleaks
-    rev: v8.30.1
+    rev: 83d9cd684c87d95d656c1458ef04895a7f1cbd8e  # v8.30.1
     hooks:
       # gitleaks-system en lugar de gitleaks: el otro id usa language: golang y
       # compila el binario con el toolchain de Go. Aquí gitleaks 8.30.1 ya está
