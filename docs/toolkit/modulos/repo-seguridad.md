@@ -20,19 +20,17 @@ skills: []
 ## Cuándo
 Al crear el repo en GitHub, en todos los proyectos. Repasarlo antes de publicar.
 
-## Instalación y uso (verificado)
-```bash
-gh extension install GitHubSecurityLab/gh-secure
-gh secure --yes --dry-run
-gh secure --yes
-gh secure status
-```
+## Uso de gh-secure
+No instales ni ejecutes gh-secure desde esta guía sin una revisión inmutable aprobada.
+Con una copia aprobada, previsualiza los cambios y confirma la cuenta y el repositorio de
+destino antes de aplicarlos.
+
 Requiere `gh` autenticado y permisos de admin en el repo.
 
 ## Repos privados
 gh-secure está pensado para repos **públicos** (allí todo es gratis). En privados, secret
 scanning y code scanning dependen del plan de GitHub; protección de ramas y Dependabot sí
-funcionan. Ejecuta primero `--dry-run` y `gh secure status` para ver qué aplica.
+funcionan.
 Por eso en privados Gitleaks es la red principal contra secretos.
 
 ## Gitleaks (verificado en su README)
@@ -52,11 +50,11 @@ Hook pre-commit en cada repo, con el framework [pre-commit](https://pre-commit.c
 ```yaml
 repos:
   - repo: https://github.com/gitleaks/gitleaks
-    rev: v8.24.2
+    rev: d5c275d6b2140fcb59bc3f58b8dd5350f5b19df6 # v8.24.2
     hooks:
       - id: gitleaks
 ```
-Después `pre-commit autoupdate` (sube `rev` a la última versión) y `pre-commit install`.
+Después ejecuta `pre-commit install`. Cambia `rev` solo a otro SHA completo aprobado.
 Saltarlo en un commit concreto: `SKIP=gitleaks git commit ...`.
 
 Falsos positivos: `.gitleaksignore` con el fingerprint del hallazgo, o comentario

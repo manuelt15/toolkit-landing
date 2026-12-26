@@ -13,6 +13,9 @@
   sin versión fijada. El arreglo de raíz está en `toolkit-public`: `modulos/diseno/MODULO.md:49`,
   `modulos/ingenieria/MODULO.md:22` y la entrada `shadcn` de `catalogo/catalog.json`. Editarlo
   aquí no basta.
+- 2026-12-26, auditoría del día (003): la guía `docs/toolkit/modulos/repo-seguridad.md` ya no
+  instala gh-secure y fija gitleaks por SHA, pero `tk` puede reponer la original. Arreglo de raíz
+  pendiente en `toolkit-public`: `modulos/repo-seguridad/MODULO.md`.
 
 ## ⛔ Decidido: no volver a proponer
 
