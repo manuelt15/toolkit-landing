@@ -6,7 +6,7 @@
   "Por qué existe" depende de él: autores (campo `repo`) y el número de skills propias.
 - Módulo `repo-seguridad`: Gitleaks en cada commit, .env fuera de git y protecciones de GitHub con gh-secure. Pasos en `docs/toolkit/modulos/repo-seguridad.md`.
 - Módulo `diseno`: falta `@shadcn/lint` (paso del módulo). Pasos en `docs/toolkit/modulos/diseno.md`.
-- Instalar la skill `grill-me`: `npx skills add mattpocock/skills --skill grill-me -g -a claude-code -a codex -a hermes-agent -y`
+- Instalar la skill `grill-me` solo mediante el flujo de `tk` con confirmación y comprobación de revisión e integridad aprobadas; si no está disponible, omitir la instalación.
 - 2026-12-20, auditoría del 19/12 (H4 y H5): la skill local `shadcn` y las guías de módulo
   (`docs/toolkit/modulos/diseno.md`, `next-react.md`) las instala `tk` desde `toolkit-public`, así
   que una actualización de `tk` puede devolver `@latest`, `allowed-tools` y los `npx skills add`
